@@ -1,0 +1,43 @@
+{
+  "navbar": ["Home", "About", "Services", "Features", "Contact"],
+  "hero": {
+    "title": "Welcome to NTech",
+    "subtitle": "Building responsive, modern websites & apps"
+  },
+  "about": {
+    "heading": "About Us",
+    "text": "We deliver high-quality digital solutions with a focus on design, performance, and scalability."
+  },
+  "services": [
+    { "title": "Design", "text": "Beautiful, modern UI/UX designs." },
+    { "title": "Development", "text": "Scalable and secure applications." },
+    { "title": "SEO", "text": "Optimized solutions for visibility." }
+  ],
+  "features": [
+    {
+      "title": "Fast Performance",
+      "text": "Optimized for speed and efficiency."
+    },
+    { "title": "Responsive Design", "text": "Looks perfect on all devices." },
+    { "title": "SEO Friendly", "text": "Better search engine rankings." }
+  ],
+  "contact": {
+    "heading": "Contact Us",
+    "text": "Get in touch with us today and bring your ideas to life."
+  },
+  "footer": {
+    "text": "© 2025 NTech. All rights reserved.",
+    "social": [
+      { "name": "Facebook", "link": "https://facebook.com" },
+      { "name": "Twitter", "link": "https://twitter.com" },
+      { "name": "LinkedIn", "link": "https://linkedin.com" }
+    ]
+  },
+  "carousel": [
+    { "src": "/images/slide1.jpg", "alt": "Slide 1" },
+    { "src": "/images/slide2.jpg", "alt": "Slide 2" },
+    { "src": "/images/slide3.jpg", "alt": "Slide 3" },
+    { "src": "/images/slide4.jpg", "alt": "Slide 4" },
+    { "src": "/images/slide5.jpg", "alt": "Slide 5" }
+  ]
+}

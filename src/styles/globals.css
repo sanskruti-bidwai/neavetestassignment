@@ -1,42 +1,172 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Custom Dark & Pink Theme */
+:root {
+  --background: #1e1e2f; /* dark navy instead of black */
+  --foreground: #ffffff; /* white text for visibility */
+  --highlight: #ff69b4; /* pink highlight */
+  --section-bg: #2a2a3d; /* slightly lighter dark sections */
+  --card-bg: #252536; /* dark card background */
+  --button-bg: #ff69b4; /* pink buttons */
+  --button-hover: #ff85c1; /* lighter pink on hover */
 }
 
 html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  color: var(--foreground);
+  font-family: "Arial", Helvetica, sans-serif;
 }
 
+/* Global Elements */
 * {
   box-sizing: border-box;
-  padding: 0;
   margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
 }
 
+/* Links */
 a {
-  color: inherit;
+  color: var(--foreground);
   text-decoration: none;
 }
+a:hover {
+  color: var(--highlight);
+}
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+/* Headings & Paragraphs */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  text-align: center;
+  color: var(--foreground);
+}
+
+/* Buttons */
+button {
+  background: var(--button-bg);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: var(--button-hover);
+}
+
+/* Sections */
+section {
+  padding: calc(2rem + 2vw) 0;
+  background: var(--section-bg);
+  border-radius: 0.5rem;
+  margin: calc(1rem + 1vw) 0;
+}
+
+/* Cards */
+.card {
+  background: var(--card-bg);
+  padding: calc(1rem + 1vw);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  color: var(--foreground);
+}
+
+/* Navbar */
+.navbar {
+  background: var(--section-bg);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  height: calc(60vh + 2vw);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; /* cover entire hero section */
+  padding: calc(2rem + 2vw);
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Carousel */
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: calc(1rem + 1vw);
+  padding: calc(1rem + 1vw) 0;
+}
+
+.carousel-item {
+  min-width: calc(300px + 10vw);
+  flex: none;
+  scroll-snap-align: start;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: calc(40vh + 5vw); /* responsive height */
+  object-fit: cover; /* ensures image covers container */
+  display: block;
+}
+
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: calc(0.5rem + 0.5vw);
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  width: 100%;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: calc(2rem + 1vw);
+  background: #222;
+  color: #fff;
+  margin-top: calc(2rem + 1vw);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: calc(1.5rem + 2vw);
+  }
+  button {
+    padding: 0.4rem 1rem;
+  }
+  .carousel-item img {
+    height: calc(30vh + 5vw);
+  }
+  .hero {
+    height: calc(40vh + 5vw);
   }
 }
